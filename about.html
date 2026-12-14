@@ -3,21 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Swayam Dabral</title>
+  <title>Swayam Dabral — About</title>
+  <meta name="description" content="About Swayam Dabral: Computer Science student at the University of Leicester." />
+  
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/about.css" />
 </head>
 <body>
-
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
   <!-- NAV -->
-  <nav>
-    <a href="index.html" class="nav-logo">sd<span style="color:var(--muted)">_</span>dev</a>
+    <nav>
+    <a href="index.html" class="nav-logo" aria-label="Swayam Dabral, home">
+      <svg viewBox="0 0 113 40" fill="none" aria-hidden="true">
+        <path d="M20 4 L4 20 L20 36" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M93 4 L109 20 L93 36" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="56.5" y="31" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" font-style="italic" letter-spacing="1">S/D</text>
+      </svg>
+    </a>
     <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
       <li><a href="about.html" class="active">About</a></li>
       <li><a href="skills.html">Skills</a></li>
       <li><a href="projects.html">Projects</a></li>
@@ -31,53 +43,47 @@
     <!-- PAGE HERO -->
     <div class="about-hero">
       <div class="section-label fade-in">About me</div>
-      <h1 class="page-banner-title fade-in fade-in-delay-1" style="font-family:var(--font); font-size:clamp(2.4rem,5vw,3.8rem); font-weight:700; color:#fff; line-height:1.1; letter-spacing:-0.02em; margin-bottom:0.5rem;">
-        Who I <em style="color:var(--accent); font-weight:300; font-style:italic;">am</em>
-      </h1>
+      <h1 class="about-title fade-in fade-in-delay-1">Who I <em>am</em></h1>
 
       <!-- INTRO GRID: text on left, photo on right -->
       <div class="about-intro-grid">
         <div class="about-text fade-in fade-in-delay-2">
           <p>
-            I'm a <strong>3rd year Computer Science student</strong> with a genuine passion
-            for building software that solves real problems. I enjoy working across the stack —
-            from designing clean user interfaces to architecting efficient back-end systems.
+            I'm a <strong>third-year Computer Science student</strong> at the University of Leicester,
+            on track for <strong>First-Class Honours</strong>. I enjoy building and testing reliable
+            backend and full-stack systems, from transactional Spring Boot services backed by
+            PostgreSQL to React front ends talking to FastAPI.
           </p>
           <p>
-            When I'm not coding, I'm usually exploring new technologies, contributing to
-            personal projects, or keeping up with the latest in <strong>AI and machine learning</strong>.
-            I believe great software is built at the crossroads of technical rigour and user empathy.
+            Alongside my degree I work as a <strong>Lab Teaching Assistant</strong>, supporting students
+            in Mathematics and Computer Architecture workshops, and I've spent the last few years in
+            customer service, so I'm used to explaining things clearly and solving problems for real people.
           </p>
           <p>
-            I'm actively looking for <strong>internship and placement opportunities</strong> where
-            I can contribute meaningfully while continuing to grow as a developer.
+            I'm looking for a <strong>graduate software engineering role</strong> building reliable,
+            customer-facing products at scale.
+          </p>
+          <p>
+            Outside of code you'll find me designing custom Lego builds, swimming, cycling,
+            travelling or gaming. I speak English fluently and Hindi natively.
           </p>
           <div class="about-education">
             <div class="edu-degree">BSc Computer Science</div>
             <div class="edu-school">University of Leicester</div>
-            <div class="edu-year">2023 – 2026 · Expected 1st Class Honours</div>
+            <div class="edu-year">Sep 2024 – Present · 73% average (First-Class)</div>
+            <div class="edu-divider"></div>
+            <div class="edu-degree">A Levels: Mathematics, Computer Science, Product Design</div>
+            <div class="edu-school">UTC Portsmouth</div>
+            <div class="edu-year">Sep 2022 – Jul 2024</div>
           </div>
         </div>
 
-        <!-- PROFILE PICTURE ELEMENT -->
+        <!-- PROFILE PICTURE -->
         <div class="profile-picture-wrapper fade-in fade-in-delay-3">
           <div class="profile-picture">
             <div class="profile-picture-ring"></div>
             <div class="profile-img-circle">
-              <!--
-                To add your photo: replace the placeholder below with:
-                <img src="path/to/your-photo.jpg" alt="Swayam Dabral" />
-                The image will be automatically cropped to a circle.
-              -->
-              <div class="profile-img-circle">
-                  <img src="my-photo.jpg" alt="Swayam Dabral"/>
-              </div>
-              
-
-              <!-- <div class="profile-placeholder">
-                <span class="placeholder-icon">🧑‍💻</span>
-                <span>Your photo<br />here</span>
-              </div> -->
+              <img src="images/profile.jpg" alt="Swayam Dabral" width="200" height="200" />
             </div>
           </div>
           <div class="profile-name-tag">
@@ -94,20 +100,20 @@
         <div class="section-label fade-in">By the numbers</div>
         <div class="about-stats fade-in fade-in-delay-1">
           <div class="stat-card">
-            <div class="stat-num">3<span>rd</span></div>
-            <div class="stat-label">Year of study</div>
+            <div class="stat-num">2<span></span></div>
+            <div class="stat-label">Hackathons co-organised</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">10<span>+</span></div>
-            <div class="stat-label">Projects built</div>
+            <div class="stat-num">~60</div>
+            <div class="stat-label">Students supported as a lab TA</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">5<span>+</span></div>
-            <div class="stat-label">Languages used</div>
+            <div class="stat-num">14</div>
+            <div class="stat-label">Society events co-organised</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">∞</div>
-            <div class="stat-label">Cups of coffee</div>
+            <div class="stat-num">15<span>+</span></div>
+            <div class="stat-label">First-years mentored</div>
           </div>
         </div>
       </div>
@@ -123,7 +129,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-copy">© 2025 Swayam Dabral · Built with HTML, CSS &amp; JS</div>
+    <div class="footer-copy">© 2026 Swayam Dabral · Built with HTML, CSS &amp; JS</div>
     <a href="#" class="footer-back">Back to top ↑</a>
   </footer>
 

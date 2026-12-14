@@ -35,16 +35,6 @@
 
 .project-card:hover::before { opacity: 1; }
 
-.project-card.featured {
-  grid-column: span 2;
-  background: var(--bg3);
-  border-color: rgba(59,130,246,0.15);
-}
-
-.project-card.featured::before {
-  opacity: 1;
-}
-
 .project-top {
   display: flex;
   justify-content: space-between;
@@ -57,17 +47,6 @@
   color: var(--muted);
   letter-spacing: 0.1em;
   font-weight: 400;
-}
-
-.featured-badge {
-  font-size: 0.65rem;
-  color: var(--accent);
-  background: rgba(59,130,246,0.1);
-  border: 1px solid rgba(59,130,246,0.2);
-  padding: 0.2rem 0.6rem;
-  border-radius: 99px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .project-links {
@@ -109,6 +88,36 @@
   margin-bottom: 1.5rem;
 }
 
+.project-desc ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.project-desc li {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.project-desc li::before {
+  content: '▸';
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.project-award {
+  font-size: 0.65rem;
+  color: var(--yellow);
+  background: rgba(251,191,36,0.1);
+  border: 1px solid rgba(251,191,36,0.25);
+  padding: 0.2rem 0.6rem;
+  border-radius: 99px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-left: 0.5rem;
+}
+
 .project-stack {
   display: flex;
   flex-wrap: wrap;
@@ -130,6 +139,11 @@
 .stack-tag.neutral { background: rgba(255,255,255,0.05); color: var(--muted); }
 
 @media (max-width: 768px) {
-  .project-card.featured { grid-column: span 1; }
   .projects-grid { grid-template-columns: 1fr; }
+}
+
+.project-sub {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.85rem;
 }

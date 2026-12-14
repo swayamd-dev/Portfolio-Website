@@ -1,8 +1,6 @@
 /* ── RESET & ROOT ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
-
 :root {
   --bg: #0b0c10;
   --bg2: #13151c;
@@ -84,6 +82,14 @@ nav {
   letter-spacing: 0.05em;
   text-decoration: none;
   font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.nav-logo svg {
+  height: 24px;
+  width: auto;
+  display: block;
 }
 
 .nav-links {
@@ -284,9 +290,24 @@ footer {
 
 /* ── RESPONSIVE ── */
 @media (max-width: 768px) {
-  nav { padding: 1rem 1.5rem; }
-  .nav-links { display: none; }
-  .page-banner { padding: 4rem 1.5rem 2rem; }
+  nav { padding: 1rem 1.5rem; flex-wrap: wrap; gap: 0.75rem; }
+  /* Keep the links visible on phones (they were hidden before, so there was no way to navigate) */
+  .nav-links { gap: 1rem; flex-wrap: wrap; }
+  .nav-links a { font-size: 0.7rem; }
+  .nav-cta { padding: 0.3rem 0.7rem; }
+  .page-wrapper { padding-top: 7rem; }
+  .page-banner { padding: 3rem 1.5rem 2rem; }
   .content-section { padding: 3rem 1.5rem; }
   footer { padding: 1.5rem; flex-direction: column; gap: 0.75rem; text-align: center; }
+}
+
+/* Hide the custom cursor on touch screens, where it would sit stuck in the corner */
+@media (hover: none), (pointer: coarse) {
+  .cursor-dot, .cursor-ring { display: none; }
+}
+
+/* Respect users who turn animations off */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade-in { opacity: 1; transform: none; transition: none; }
 }

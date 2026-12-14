@@ -1,18 +1,24 @@
 /* ── ABOUT PAGE ── */
 
-
-.profile-img-circle {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: 55% 30%;   /* tweak these to centre your face */
-    }
-
-
 .about-hero {
   padding: 5rem 3rem 4rem;
   max-width: 1100px;
   margin: 0 auto;
+}
+
+.about-title {
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.about-title em {
+  color: var(--accent);
+  font-weight: 300;
+  font-style: italic;
 }
 
 .about-intro-grid {
@@ -73,40 +79,20 @@
   border-radius: 50%;
   overflow: hidden;
   border: 3px solid var(--bg);
-  background: var(--bg3);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: radial-gradient(circle at 50% 0%, #6079a1 0%, #5a729a 55%, #4f6384 100%);
 }
 
 .profile-img-circle img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
+  /* height: 100%; */
+  height: auto;
+  /* object-fit: cover; */
+  /* object-position: center;   photo is pre-cropped with the face centred */
   display: block;
-}
-
-/* Placeholder shown when no image is set */
-.profile-img-circle .profile-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  color: var(--muted);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  text-align: center;
-  padding: 1rem;
-  width: 100%;
-  height: 100%;
-}
-
-.profile-img-circle .profile-placeholder .placeholder-icon {
-  font-size: 2.5rem;
-  opacity: 0.4;
+  margin-top: 5%;
+  transform: translateX(-1%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 10%);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 10%);
 }
 
 .profile-name-tag {
@@ -168,6 +154,12 @@
 .edu-year {
   font-size: 0.78rem;
   color: var(--muted);
+}
+
+.edu-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 1rem 0;
 }
 
 /* ── STATS GRID ── */
@@ -254,12 +246,12 @@
 }
 
 @media (max-width: 768px) {
-  .about-hero { padding: 4rem 1.5rem 2.5rem; }
+  .about-hero { padding: 3rem 1.5rem 2.5rem; }
   .about-stats-section { padding: 3rem 1.5rem; }
   .about-cta { padding: 2rem 1.5rem; }
 
   .profile-picture-wrapper {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
   }
 }

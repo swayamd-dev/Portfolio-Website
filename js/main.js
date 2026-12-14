@@ -8,7 +8,14 @@
 
   let mx = 0, my = 0, rx = 0, ry = 0;
 
+  // Hidden until the mouse first moves, so it doesn't sit in the top-left corner
+  dot.style.opacity = ring.style.opacity = '0';
+
   document.addEventListener('mousemove', e => {
+    if (dot.style.opacity === '0') {
+      dot.style.opacity = ring.style.opacity = '1';
+      rx = e.clientX; ry = e.clientY;
+    }
     mx = e.clientX; my = e.clientY;
     dot.style.left = mx + 'px';
     dot.style.top  = my + 'px';

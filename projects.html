@@ -3,21 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects — Swayam Dabral</title>
+  <title>Swayam Dabral — Projects</title>
+  <meta name="description" content="Software projects built by Swayam Dabral." />
+  
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+  
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/projects.css" />
 </head>
 <body>
-
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
   <!-- NAV -->
   <nav>
-    <a href="index.html" class="nav-logo">sd<span style="color:var(--muted)">_</span>dev</a>
+    <a href="index.html" class="nav-logo" aria-label="Swayam Dabral, home">
+      <svg viewBox="0 0 113 40" fill="none" aria-hidden="true">
+        <path d="M20 4 L4 20 L20 36" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M93 4 L109 20 L93 36" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="56.5" y="31" text-anchor="middle" fill="currentColor" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" font-style="italic" letter-spacing="1">S/D</text>
+      </svg>
+    </a>
     <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="skills.html">Skills</a></li>
       <li><a href="projects.html" class="active">Projects</a></li>
@@ -38,90 +50,101 @@
     <div class="content-section">
       <div class="projects-grid">
 
-        <!-- Featured -->
-        <div class="project-card featured fade-in">
+        <!-- 01 -->
+        <div class="project-card fade-in">
           <div class="project-top">
-            <span class="project-num">
-              01 &nbsp;<span class="featured-badge">Featured</span>
-            </span>
+            <span class="project-num">01</span>
             <div class="project-links">
-              <a href="https://github.com/swayamd10" class="project-link" target="_blank" title="GitHub">↗</a>
+              <!-- Swap this for the project's own repo link when it's public -->
+              <a href="https://github.com/swayamd-dev/Battleships-AI" class="project-link" target="_blank" rel="noopener" title="GitHub">↗</a>
             </div>
           </div>
-          <div class="project-name">AI Study Companion</div>
-          <p class="project-desc">
-            A full-stack web application that leverages the OpenAI API to generate personalised
-            study plans, quizzes, and summaries from uploaded lecture notes. Built with a
-            React frontend and a Flask API backend, with PostgreSQL for persistent storage.
-            Implements JWT auth, PDF parsing, and real-time streaming responses.
-          </p>
+          <div class="project-name">Battleships AI</div>
+          <div class="project-desc">
+            <ul>
+              <li>Developed a tabular Q-Learning agent with epsilon-greedy action selection (70% exploration) and Bellman-equation Q-value updates (0.9 learning rate, 0.9 discount factor), driven by +1 hit / −1 miss rewards.</li>
+              <li>Persisted a 200-entry Q-table (2 states × 100 board cells) to file after every move, so the agent keeps what it learned across games.</li>
+            </ul>
+          </div>
           <div class="project-stack">
-            <span class="stack-tag green">React</span>
-            <span class="stack-tag purple">Flask</span>
-            <span class="stack-tag yellow">OpenAI API</span>
-            <span class="stack-tag pink">PostgreSQL</span>
-            <span class="stack-tag neutral">JWT</span>
+            <span class="stack-tag green">Python</span>
+            <span class="stack-tag purple">NumPy</span>
+            <span class="stack-tag yellow">Q-Learning</span>
+            <span class="stack-tag pink">Reinforcement Learning</span>
           </div>
         </div>
 
         <!-- 02 -->
-        <div class="project-card fade-in">
+        <div class="project-card fade-in fade-in-delay-1">
           <div class="project-top">
             <span class="project-num">02</span>
             <div class="project-links">
-              <a href="https://github.com/swayamd10" class="project-link" target="_blank" title="GitHub">↗</a>
+              <!-- Swap this for the project's own repo link when it's public -->
+              <a href="https://github.com/swayamd-dev" class="project-link" target="_blank" rel="noopener" title="GitHub">↗</a>
             </div>
           </div>
-          <div class="project-name">Budget Tracker CLI</div>
-          <p class="project-desc">
-            A command-line budgeting tool in Python with SQLite storage, category tagging,
-            monthly reports, and matplotlib visualisations. Supports CSV import/export.
-          </p>
+          <div class="project-name">Algorithm Visualiser</div>
+          <div class="project-desc">
+            <ul>
+              <li>Built a React and FastAPI platform that animates 5 sorting algorithms (bubble, insertion, selection, merge, quick) step by step, with a REST endpoint per algorithm.</li>
+              <li>Integrated the Gemini API to generate beginner-friendly explanations for each swap and finalise step, requested asynchronously so the animation is never blocked.</li>
+            </ul>
+          </div>
           <div class="project-stack">
-            <span class="stack-tag green">Python</span>
-            <span class="stack-tag purple">SQLite</span>
-            <span class="stack-tag yellow">Matplotlib</span>
+            <span class="stack-tag green">React</span>
+            <span class="stack-tag purple">FastAPI</span>
+            <span class="stack-tag yellow">Python</span>
+            <span class="stack-tag pink">JavaScript</span>
+            <span class="stack-tag neutral">Tailwind CSS</span>
+            <span class="stack-tag green">Gemini AI</span>
           </div>
         </div>
 
         <!-- 03 -->
-        <div class="project-card fade-in fade-in-delay-1">
+        <div class="project-card fade-in fade-in-delay-2">
           <div class="project-top">
             <span class="project-num">03</span>
             <div class="project-links">
-              <a href="https://github.com/swayamd10" class="project-link" target="_blank" title="GitHub">↗</a>
+              <!-- Swap this for the project's own repo link when it's public -->
+              <a href="https://github.com/swayamd-dev/SkillsQuest-Educational-Learning-Platform" class="project-link" target="_blank" rel="noopener" title="GitHub">↗</a>
             </div>
           </div>
-          <div class="project-name">Pathfinding Visualiser</div>
-          <p class="project-desc">
-            An interactive browser tool that animates Dijkstra's, A*, and BFS algorithms
-            on a configurable grid. Built in vanilla JS with Canvas API — zero dependencies.
-          </p>
+          <div class="project-name">SkillsQuest <span class="project-sub">· Educational learning platform</span></div>
+          <div class="project-desc">
+            <ul>
+              <li>Developed the course review feature: 1–5 ratings and written reviews, limited to completed courses, with one review per user per course enforced by a database constraint.</li>
+              <li>Built course completion tracking that awards 100 XP, blocks duplicate completions, reverses XP on restart and triggers badge checks, using transactional service methods.</li>
+            </ul>
+          </div>
           <div class="project-stack">
-            <span class="stack-tag yellow">JavaScript</span>
-            <span class="stack-tag neutral">Canvas API</span>
-            <span class="stack-tag green">Algorithms</span>
+            <span class="stack-tag green">Java</span>
+            <span class="stack-tag purple">Spring Boot</span>
+            <span class="stack-tag yellow">PostgreSQL</span>
           </div>
         </div>
 
         <!-- 04 -->
-        <div class="project-card fade-in fade-in-delay-2">
+        <div class="project-card fade-in fade-in-delay-3">
           <div class="project-top">
-            <span class="project-num">04</span>
+            <span class="project-num">04 <span class="project-award">Hackathon honourable mention</span></span>
             <div class="project-links">
-              <a href="https://github.com/swayamd10" class="project-link" target="_blank" title="GitHub">↗</a>
+              <!-- Swap this for the project's own repo link when it's public -->
+              <a href="https://github.com/swayamd-dev/IBM-Hackathon" class="project-link" target="_blank" rel="noopener" title="GitHub">↗</a>
             </div>
           </div>
-          <div class="project-name">Movie Recommendation Engine</div>
-          <p class="project-desc">
-            Collaborative filtering model using cosine similarity on the MovieLens dataset.
-            Python/scikit-learn backend exposed as a REST API with a minimal React UI.
-          </p>
+          <div class="project-name">AIVest <span class="project-sub">· Gamified investment website</span></div>
+          <div class="project-desc">
+            <ul>
+              <li>Built a gamified investment platform in a team of four at the LeicesterCS IBM Hackathon, earning an honourable mention among about 30 teams.</li>
+              <li>Integrated the Yahoo Finance API to plot 7-day opening and closing prices for any ticker in interactive Chart.js charts with zoom and pan.</li>
+            </ul>
+          </div>
           <div class="project-stack">
-            <span class="stack-tag green">Python</span>
-            <span class="stack-tag purple">scikit-learn</span>
-            <span class="stack-tag pink">React</span>
-            <span class="stack-tag neutral">REST API</span>
+            <span class="stack-tag green">HTML5</span>
+            <span class="stack-tag purple">CSS</span>
+            <span class="stack-tag yellow">JavaScript</span>
+            <span class="stack-tag pink">Spring Boot</span>
+            <span class="stack-tag neutral">MySQL</span>
           </div>
         </div>
 
@@ -132,7 +155,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-copy">© 2025 Swayam Dabral · Built with HTML, CSS &amp; JS</div>
+    <div class="footer-copy">© 2026 Swayam Dabral · Built with HTML, CSS &amp; JS</div>
     <a href="#" class="footer-back">Back to top ↑</a>
   </footer>
 
