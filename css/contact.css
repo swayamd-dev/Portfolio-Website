@@ -45,6 +45,11 @@
 .contact-link-icon.purple { background: rgba(129,140,248,0.1); color: var(--accent2); }
 .contact-link-icon.yellow { background: rgba(251,191,36,0.1);  color: var(--yellow); }
 
+.contact-link-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
 .contact-link-text .label {
   font-size: 0.68rem;
   color: var(--muted);
